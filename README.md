@@ -1,0 +1,2 @@
+# kausar-oralbek-tas
+qwertyuiop
